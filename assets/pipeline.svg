@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Animated GitOps pipeline: code, build, plan, deploy, observe">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#101c2c"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e75b6"/>
+      <stop offset="1" stop-color="#00c9a7"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#1b2a3d" stroke-width="0.6"/>
+    </pattern>
+  </defs>
+
+  <style>
+    text { font-family: 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+    .title { fill: #c9d1d9; font-size: 15px; }
+    .label { fill: #8b9bb0; font-size: 13px; text-anchor: middle; }
+    .icon  { fill: #8b9bb0; font-size: 22px; text-anchor: middle; }
+    .node  { fill: #0d1117; stroke: #2a3b52; stroke-width: 2; }
+    .flow  { stroke-dasharray: 8 10; animation: dash 1.2s linear infinite; }
+    .stage { transform-box: fill-box; transform-origin: center; animation: pulse 10s ease-in-out infinite; }
+    .s1 { animation-delay: 0s; } .s2 { animation-delay: 2s; } .s3 { animation-delay: 4s; }
+    .s4 { animation-delay: 6s; } .s5 { animation-delay: 8s; }
+    .ring { fill: none; stroke: #00c9a7; stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; animation: ripple 10s ease-out infinite; }
+    .log { fill: #00c9a7; font-size: 13px; opacity: 0; animation: logfade 10s linear infinite; }
+    .l1 { animation-delay: 0s; } .l2 { animation-delay: 2s; } .l3 { animation-delay: 4s; }
+    .l4 { animation-delay: 6s; } .l5 { animation-delay: 8s; }
+    .beat { stroke-dasharray: 600; stroke-dashoffset: 600; animation: beat 3s linear infinite; }
+    .blink { animation: blink 1s steps(2, start) infinite; }
+
+    @keyframes dash { to { stroke-dashoffset: -18; } }
+    @keyframes pulse {
+      0%   { transform: scale(1); }
+      4%   { transform: scale(1.18); }
+      14%  { transform: scale(1.18); }
+      22%  { transform: scale(1); }
+      100% { transform: scale(1); }
+    }
+    @keyframes ripple {
+      0%   { opacity: 0.9; transform: scale(1); }
+      18%  { opacity: 0;   transform: scale(2.1); }
+      100% { opacity: 0;   transform: scale(2.1); }
+    }
+    @keyframes logfade {
+      0%   { opacity: 0; }
+      3%   { opacity: 1; }
+      18%  { opacity: 1; }
+      22%  { opacity: 0; }
+      100% { opacity: 0; }
+    }
+    @keyframes beat { 0% { stroke-dashoffset: 600; } 100% { stroke-dashoffset: -600; } }
+    @keyframes blink { to { opacity: 0; } }
+  </style>
+
+  <rect width="900" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="900" height="300" rx="16" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- window chrome -->
+  <circle cx="28" cy="26" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="26" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="26" r="6" fill="#27c93f"/>
+  <text class="title" x="450" y="31" text-anchor="middle">jithu@platform:~/gitops $ ./ship-it.sh<tspan class="blink" fill="#00c9a7"> ▍</tspan></text>
+
+  <!-- connector (static base + animated flow) -->
+  <line x1="100" y1="130" x2="800" y2="130" stroke="#1f2f45" stroke-width="4" stroke-linecap="round"/>
+  <line class="flow" x1="100" y1="130" x2="800" y2="130" stroke="url(#line)" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- stage 1: Code -->
+  <g>
+    <circle class="ring s1" cx="100" cy="130" r="32"/>
+    <g class="stage s1">
+      <circle class="node" cx="100" cy="130" r="32"/>
+      <text class="icon" x="100" y="138">&lt;/&gt;</text>
+    </g>
+    <text class="label" x="100" y="190">Code</text>
+  </g>
+  <!-- stage 2: Build -->
+  <g>
+    <circle class="ring s2" cx="275" cy="130" r="32"/>
+    <g class="stage s2">
+      <circle class="node" cx="275" cy="130" r="32"/>
+      <text class="icon" x="275" y="139">⚙</text>
+    </g>
+    <text class="label" x="275" y="190">Build</text>
+  </g>
+  <!-- stage 3: Test -->
+  <g>
+    <circle class="ring s3" cx="450" cy="130" r="32"/>
+    <g class="stage s3">
+      <circle class="node" cx="450" cy="130" r="32"/>
+      <text class="icon" x="450" y="139">✔</text>
+    </g>
+    <text class="label" x="450" y="190">Plan</text>
+  </g>
+  <!-- stage 4: Deploy -->
+  <g>
+    <circle class="ring s4" cx="625" cy="130" r="32"/>
+    <g class="stage s4">
+      <circle class="node" cx="625" cy="130" r="32"/>
+      <text class="icon" x="625" y="139">☸</text>
+    </g>
+    <text class="label" x="625" y="190">Deploy</text>
+  </g>
+  <!-- stage 5: Monitor -->
+  <g>
+    <circle class="ring s5" cx="800" cy="130" r="32"/>
+    <g class="stage s5">
+      <circle class="node" cx="800" cy="130" r="32"/>
+      <text class="icon" x="800" y="139">◉</text>
+    </g>
+    <text class="label" x="800" y="190">Observe</text>
+  </g>
+
+  <!-- travelling packet -->
+  <g filter="url(#glow)">
+    <circle r="7" fill="#00c9a7">
+      <animateMotion dur="10s" repeatCount="indefinite" calcMode="linear"
+                     keyPoints="0;1;1" keyTimes="0;0.8;1"
+                     path="M100,130 L800,130"/>
+    </circle>
+  </g>
+
+  <!-- log lines -->
+  <g>
+    <text class="log l1" x="450" y="232" text-anchor="middle">▸ git push origin main</text>
+    <text class="log l2" x="450" y="232" text-anchor="middle">▸ drone ci: build + test passed</text>
+    <text class="log l3" x="450" y="232" text-anchor="middle">▸ terragrunt plan → apply (GCP + AWS)</text>
+    <text class="log l4" x="450" y="232" text-anchor="middle">▸ argocd app sync → Healthy</text>
+    <text class="log l5" x="450" y="232" text-anchor="middle">▸ grafana: all green, KEDA scaled ✓</text>
+  </g>
+
+  <!-- heartbeat -->
+  <path class="beat" d="M0,270 L120,270 L140,270 L152,248 L166,288 L180,262 L192,270 L330,270 L350,270 L362,248 L376,288 L390,262 L402,270 L540,270 L560,270 L572,248 L586,288 L600,262 L612,270 L750,270 L770,270 L782,248 L796,288 L810,262 L822,270 L900,270"
+        fill="none" stroke="url(#line)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+</svg>

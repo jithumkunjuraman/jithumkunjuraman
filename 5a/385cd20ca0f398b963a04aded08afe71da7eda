@@ -1,0 +1,25 @@
+assets/pipeline.svg
+  s_a2ea698bd3aa2a::t_b2b456525607ed 2-67,69-98,100-116,118-131,136-141
+  s_a2ea698bd3aa2a::t_e1796bc6c6c973 1,68,99,117,132-135
+README.md
+  s_a2ea698bd3aa2a::t_e4c392509dd8b0 1,9-13,15,17,19,21-22,26,28-29,34,50-52,56-57,60,66-67,100-117,119-122,124,126
+  s_a2ea698bd3aa2a::t_725c9c7ef2b7fa 3,5,7,23-25,30-33,36,38-48,54,58-59,61-65,68-99,118
+  s_a2ea698bd3aa2a::t_e593fadbc57c38 53
+  s_a2ea698bd3aa2a::t_c76a60dda7947e 55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5a385cd20ca0f398b963a04aded08afe71da7eda",
+  "prompts": {},
+  "sessions": {
+    "s_a2ea698bd3aa2a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e250a890-57a3-4141-990a-58516523a21f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "jithumkunjuraman <jithu.kunjuraman@deliveryhero.com>"
+    }
+  }
+}

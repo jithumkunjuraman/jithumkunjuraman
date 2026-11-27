@@ -1,0 +1,23 @@
+README.md
+  s_510debb2087538::t_466eea57bf6d63 3,124
+assets/footer.svg
+  s_510debb2087538::t_8c5a6d0d1c95a5 1-16
+assets/header.svg
+  s_510debb2087538::t_33cb5da6f363c1 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d8b7189aa96f19a9b0b448d851bd9ded37bfd057",
+  "prompts": {},
+  "sessions": {
+    "s_510debb2087538": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_510debb2087538",
+        "model": "unknown"
+      },
+      "human_author": "jithumkunjuraman <jithu.kunjuraman@deliveryhero.com>"
+    }
+  }
+}

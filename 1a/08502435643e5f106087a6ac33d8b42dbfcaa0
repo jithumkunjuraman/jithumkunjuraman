@@ -1,0 +1,19 @@
+README.md
+  s_a2ea698bd3aa2a::t_57d166e7be887b 101-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1a08502435643e5f106087a6ac33d8b42dbfcaa0",
+  "prompts": {},
+  "sessions": {
+    "s_a2ea698bd3aa2a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e250a890-57a3-4141-990a-58516523a21f",
+        "model": "unknown"
+      },
+      "human_author": "jithumkunjuraman <jithu.kunjuraman@deliveryhero.com>"
+    }
+  }
+}

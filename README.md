@@ -18,13 +18,6 @@
 
 ## 👋 About Me
 
-```bash
-$ whoami
-jithu — Senior Systems Engineer @ Delivery Hero SE, Berlin 🇩🇪
-$ cat focus.txt
-multi-cloud (GCP + AWS) · Kubernetes-native IaC · cloud governance · cost optimisation · toil elimination
-```
-
 | | |
 |---|---|
 | 🏢 **Now** | Senior Systems Engineer at **Delivery Hero SE**, Berlin (since Sep 2021) |

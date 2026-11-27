@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Jithu M Kunjuraman - Senior Systems Engineer">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0e75b6"/>
+      <stop offset="1" stop-color="#00c9a7"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="900" height="220" rx="16"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .w1 { animation: drift 9s ease-in-out infinite alternate; }
+    .w2 { animation: drift 12s ease-in-out infinite alternate-reverse; }
+    @keyframes drift { from { transform: translateX(-60px); } to { transform: translateX(0); } }
+    .name { animation: rise 1.2s ease-out both; }
+    .sub { animation: rise 1.2s ease-out .4s both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+  <g clip-path="url(#c)">
+    <rect width="900" height="220" fill="url(#g)"/>
+    <g class="w1" opacity="0.25" fill="#fff">
+      <path d="M0 150 C 100 120, 200 180, 300 150 S 500 120, 600 150 S 800 180, 960 150 V220 H0Z"/>
+    </g>
+    <g class="w2" opacity="0.18" fill="#fff">
+      <path d="M0 175 C 120 145, 220 205, 330 175 S 540 145, 650 175 S 850 205, 960 175 V220 H0Z"/>
+    </g>
+  </g>
+  <text class="name" x="450" y="102" text-anchor="middle" font-size="50" font-weight="700" fill="#fff">Jithu M Kunjuraman</text>
+  <text class="sub" x="450" y="140" text-anchor="middle" font-size="18" fill="#fff" opacity="0.95">Senior Systems Engineer  |  Multi-Cloud &amp; Kubernetes Platform</text>
+</svg>

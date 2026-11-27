@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:00c9a7&height=220&section=header&text=Jithu%20M%20Kunjuraman&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Senior%20Systems%20Engineer%20%7C%20Multi-Cloud%20%26%20Kubernetes%20Platform&descAlignY=58&descSize=18&animation=fadeIn" alt="header" width="100%"/>
+<img src="assets/header.svg" alt="Jithu M Kunjuraman" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Senior+Systems+Engineer+%40+Delivery+Hero+%F0%9F%93%8D+Berlin;GCP+%7C+AWS+%7C+Kubernetes+%7C+Terraform+%7C+Golang;Building+Kubernetes+operators+%26+cloud+golden+paths;GitOps+%7C+Governance+%7C+Observability" alt="Typing SVG" /></a>
 
@@ -121,6 +121,6 @@ multi-cloud (GCP + AWS) · Kubernetes-native IaC · cloud governance · cost opt
 
 `git commit -m "Pretty much on the DevOps and Infrastructure"` 😁
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9a7,100:0e75b6&height=100&section=footer" alt="footer" width="100%"/>
+<img src="assets/footer.svg" alt="footer" width="100%"/>
 
 </div>

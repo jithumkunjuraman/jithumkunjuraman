@@ -98,6 +98,16 @@
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=jithumkunjuraman&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub stats" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jithumkunjuraman&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
+<br/><br/>
+
+### 🟩 Contributions
+
+<img src="https://ghchart.rshah.org/0e75b6/jithumkunjuraman" alt="Contribution graph" width="95%" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=jithumkunjuraman&bg_color=0d1117&color=00c9a7&line=0e75b6&point=ffffff&area=true&area_color=0e75b6&hide_border=true" alt="Activity graph" width="95%" />
+
 </div>
 
 ## 🤝 Connect With Me

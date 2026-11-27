@@ -44,7 +44,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=gcp,aws,kubernetes,docker,terraform,go,python,bash,linux,githubactions,jenkins,argocd,prometheus,grafana,elasticsearch,redis,mysql,postgres,mongodb,nginx&perline=10" alt="Skills" />
+<img src="https://skillicons.dev/icons?i=gcp,aws,kubernetes,docker,terraform,go,python,bash,linux,githubactions,jenkins,prometheus,grafana,elasticsearch,redis,mysql,postgres,mongodb,nginx&perline=10" alt="Skills" />
 
 <br/><br/>
 
